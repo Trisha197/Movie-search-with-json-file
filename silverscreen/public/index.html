@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SilverScreen – Ghibli Movie Journal</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='40' fill='%231a1a1a'/><circle cx='35' cy='42' r='6' fill='white'/><circle cx='65' cy='42' r='6' fill='white'/><circle cx='37' cy='44' r='2' fill='%231a1a1a'/><circle cx='63' cy='44' r='2' fill='%231a1a1a'/><path d='M40 65 Q50 75 60 65' stroke='white' stroke-width='3' fill='none' stroke-linecap='round'/></svg>" />
+
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body class="light-mode">
+  <!-- FIXED NAVBAR -->
+ <nav class="navbar">
+  <div class="nav-container">
+    <!-- Left: Logo + Name -->
+    <div class="nav-brand">
+      <!-- Inline SVG Soot Sprite (always works) -->
+      <svg class="logo-icon" viewBox="0 0 100 100" width="40" height="40" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="50" cy="50" r="40" fill="#1a1a1a" />
+        <circle cx="35" cy="42" r="6" fill="white" />
+        <circle cx="65" cy="42" r="6" fill="white" />
+        <circle cx="37" cy="44" r="2" fill="#1a1a1a" />
+        <circle cx="63" cy="44" r="2" fill="#1a1a1a" />
+        <path d="M 40 65 Q 50 75 60 65" stroke="white" stroke-width="3" fill="none" stroke-linecap="round" />
+        <circle cx="20" cy="25" r="3" fill="#e8b84b" />
+        <circle cx="80" cy="30" r="2" fill="#e8b84b" />
+        <circle cx="70" cy="15" r="2.5" fill="#e8b84b" />
+        <circle cx="25" cy="75" r="2" fill="#e8b84b" />
+      </svg>
+      <span class="brand-name">SilverScreen</span>
+    </div>
+
+    <!-- Right: Nav Links + Buttons -->
+    <div class="nav-actions">
+      <a href="#searchSection" class="nav-link">Search</a>
+      <a href="#watchlistSection" class="nav-link">My List</a>
+      <button id="themeToggle" class="nav-btn theme-btn" aria-label="Toggle theme">
+        <svg class="icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="12" cy="12" r="5" />
+          <path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42" />
+        </svg>
+      </button>
+      <button class="nav-btn settings-btn" aria-label="Settings">
+        <svg class="icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="12" cy="12" r="3" />
+          <path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42" />
+        </svg>
+      </button>
+    </div>
+  </div>
+</nav>
+
+  <!-- MAIN CONTENT -->
+  <main>
+    <!-- Search Section -->
+    <section id="searchSection" class="content-section">
+      <div class="container">
+        <div class="search-area">
+          <input type="text" id="searchInput" placeholder="Search for a movie..." />
+          <button id="searchBtn">Search</button>
+        </div>
+        <div id="movieGrid">
+          <p class="placeholder">Search for a movie to get started</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Watchlist Section -->
+    <section id="watchlistSection" class="content-section">
+      <div class="container">
+        <h2 class="section-title">My List</h2>
+        <ul id="watchlistItems">
+          <li class="empty-msg">No movies saved yet</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
