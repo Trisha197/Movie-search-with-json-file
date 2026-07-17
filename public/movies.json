@@ -118,5 +118,84 @@
     "Title": "The Lord of the Rings: The Fellowship of the Ring",
     "Year": "2001",
     "Poster": "https://m.media-amazon.com/images/M/MV5BN2EyZjM3NzUtNWUzMi00MTgxLWI0NTctMzY4M2VlOTdjZWRiXkEyXkFqcGdeQXVyNDUzOTQ5MjY@._V1_SX300.jpg"
+  },
+  {
+    "imdbID": "tt33764258",
+    "Title": "The Odyssey",
+    "Year": "2026",
+    "Poster": "https://www.imdb.com/title/tt33764258/mediaviewer/rm1030735874/?ref_=tt_ov_i"
+  },
+  {
+    "imdbID": "tt12042730",
+    "Title": "Project Hail Mary",
+    "Year": "2026",
+    "Poster": "https://www.imdb.com/title/tt12042730/mediaviewer/rm341827330/?ref_=tt_ov_i"
+  },
+  {
+    "imdbID": "tt10954600",
+    "Title": "Dune: Part Two",
+    "Year": "2023",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMTY4ZDIxYjktYjQ0Mi00ZDYyLWI1ZjQtM2E0YzQyZDE3N2I1XkEyXkFqcGdeQXVyMTkxNjUyNQ@@._V1_SX300.jpg"
+  },
+  {
+    "imdbID": "tt6751668",
+    "Title": "Parasite",
+    "Year": "2019",
+    "Poster": "https://www.imdb.com/title/tt6751668/mediaviewer/rm3194916865/?ref_=tt_ov_i"
+  },
+  {
+    "imdbID": "tt10872600",
+    "Title": "Spider-Man: No Way Home",
+    "Year": "2021",
+    "Poster": "https://www.imdb.com/title/tt10872600/mediaviewer/rm2798542593/?ref_=tt_ov_i"
+  },
+  {
+    "imdbID": "tt4154796",
+    "Title": "Avengers: Endgame",
+    "Year": "2019",
+    "Poster": "https://www.imdb.com/title/tt4154796/mediaviewer/rm4040517633/?ref_=tt_ov_i"
+  },
+  {
+    "imdbID": "tt0111161",
+    "Title": "The Shawshank Redemption",
+    "Year": "1994",
+    "Poster": "https://www.imdb.com/title/tt0111161/mediaviewer/rm10105600/?ref_=tt_ov_i"
+  },
+  {
+    "imdbID": "tt0468569",
+    "Title": "The Dark Knight",
+    "Year": "2008",
+    "Poster": "https://www.imdb.com/title/tt0468569/mediaviewer/rm4023877632/?ref_=tt_ov_i"
+  },
+  {
+    "imdbID": "tt1375666",
+    "Title": "Inception",
+    "Year": "2010",
+    "Poster": "https://www.imdb.com/title/tt1375666/mediaviewer/rm3426651392/?ref_=tt_ov_i"
+  },
+  {
+    "imdbID": "tt0137523",
+    "Title": "Fight Club",
+    "Year": "1999",
+    "Poster": "https://www.imdb.com/title/tt0137523/mediaviewer/rm10105600/?ref_=tt_ov_i"
+  },
+  {
+    "imdbID": "tt0109830",
+    "Title": "Forrest Gump",
+    "Year": "1994",
+    "Poster": "https://www.imdb.com/title/tt0109830/mediaviewer/rm10105600/?ref_=tt_ov_i"
+  },
+  {
+    "imdbID": "tt0110912",
+    "Title": "Pulp Fiction",
+    "Year": "1994",
+    "Poster": "https://www.imdb.com/title/tt0110912/mediaviewer/rm10105600/?ref_=tt_ov_i"
+  },
+  {
+    "imdbID": "tt0120815",
+    "Title": "Saving Private Ryan",
+    "Year": "1998",
+    "Poster": "https://www.imdb.com/title/tt0120815/mediaviewer/rm10105600/?ref_=tt_ov_i"
   }
+  
 ]
